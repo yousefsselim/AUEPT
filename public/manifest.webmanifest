@@ -1,0 +1,17 @@
+{
+  "name": "AUEPT Reading Lab",
+  "short_name": "Reading Lab",
+  "description": "AUEPT and TOEFL reading comprehension practice with vocabulary support.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f8fc",
+  "theme_color": "#0b5ed7",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "48x48",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

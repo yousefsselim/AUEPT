@@ -1,0 +1,68 @@
+:root {
+  --app-blue: #0b5ed7;
+  --app-blue-dark: #073f91;
+  --app-blue-soft: #eaf3ff;
+  --app-green: #198754;
+  --app-green-soft: #e7f6ee;
+  --app-red: #d93838;
+  --app-red-soft: #fff0f0;
+  --app-white: #ffffff;
+  --app-bg: #f5f8fc;
+  --app-surface: #ffffff;
+  --app-text: #172033;
+  --app-muted: #667085;
+  --app-border: #dde7f3;
+  --app-shadow: 0 18px 45px rgba(12, 45, 94, 0.11);
+  --bs-body-font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --bs-primary: var(--app-blue);
+  --bs-success: var(--app-green);
+  color: var(--app-text);
+  background: var(--app-bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root[data-theme='dark'] {
+  --app-blue: #62a2ff;
+  --app-blue-dark: #9ec5ff;
+  --app-blue-soft: rgba(98, 162, 255, 0.13);
+  --app-green: #38d48a;
+  --app-green-soft: rgba(56, 212, 138, 0.13);
+  --app-red: #ff6b6b;
+  --app-red-soft: rgba(255, 107, 107, 0.13);
+  --app-bg: #101827;
+  --app-surface: #172033;
+  --app-text: #edf4ff;
+  --app-muted: #a9b8cf;
+  --app-border: #2b3b54;
+  --app-shadow: 0 18px 45px rgba(0, 0, 0, 0.28);
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at top left, rgba(25, 135, 84, 0.11), transparent 30rem),
+    linear-gradient(180deg, var(--app-blue-soft), var(--app-bg) 24rem);
+  color: var(--app-text);
+}
+
+button,
+a {
+  transition: all 180ms ease;
+}
+
+#root {
+  min-height: 100vh;
+}
